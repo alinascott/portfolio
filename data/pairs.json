@@ -1,8 +1,0 @@
-{
-  "_schema": "Order and headings for the paired-reading view. Each id matches a pair_id in quotes.json. heading must be a verbatim phrase from heading_quote (a quote id) or heading_event (an event title); the loader warns if it is not. Columns are built from quotes.json: earliest-year quotes on the left, later ones on the right; if every quote shares a year, the left column shows the earlier events those quotes' events echo (e.g. Earle 1859).",
-  "pairs": [
-    { "id": "looking-indian", "heading": "the resemblance of Indians", "heading_quote": "q-brown" },
-    { "id": "tribe-or-race", "heading": "Tribe or Race", "heading_event": "earle-enumeration-1859" },
-    { "id": "last-indian", "heading": "the last one died years ago", "heading_quote": "q-attaquin-last" }
-  ]
-}
