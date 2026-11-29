@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Resemblance of Indians — Timeline</title>
+  <meta name="description" content="An interactive timeline accompanying Alina I. Scott's essay on the racial logic of tribal recognition in Massachusetts and Mashpee struggles for recognition.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111111'/%3E%3Cpath d='M7 23 C7 6 25 6 25 23' fill='none' stroke='%23ff5a5f' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/spectral-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Apply a saved theme before first paint to avoid a flash.
+    try {
+      const t = localStorage.getItem('rv-theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    } catch (e) { /* storage unavailable: follow the system setting */ }
+    // Inside the portfolio's preview frame the back link is redundant; hide it.
+    try { if (window.self !== window.top) document.documentElement.classList.add('is-embedded'); }
+    catch (e) { document.documentElement.classList.add('is-embedded'); }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#timeline">Skip to timeline</a>
+
+  <header class="masthead">
+    <fieldset class="theme-switch">
+      <legend class="visually-hidden">Color theme</legend>
+      <label><input type="radio" name="theme" value="auto" checked><span>Auto</span></label>
+      <label><input type="radio" name="theme" value="light"><span>Light</span></label>
+      <label><input type="radio" name="theme" value="dark"><span>Dark</span></label>
+    </fieldset>
+    <a class="back-link" href="../#resemblance" target="_top"><span aria-hidden="true">←</span> Back to portfolio</a>
+    <p class="kicker">An interactive timeline accompanying</p>
+    <h1>“The Resemblance of Indians”</h1>
+    <p class="subtitle">The Racial Logic of Tribal Recognition in Massachusetts and the Long History of Mashpee Struggles for Recognition</p>
+    <p class="byline">Alina I. Scott</p>
+    <p class="lede" id="lede"></p>
+  </header>
+
+  <main class="layout">
+    <section class="viz" aria-labelledby="viz-title">
+      <h2 id="viz-title" class="visually-hidden">Timeline, 1650–2024</h2>
+
+      <div class="filters" id="filters" role="search" aria-label="Filter events"></div>
+
+      <div class="toolbar" role="toolbar" aria-label="Timeline view">
+        <div class="zoom-controls">
+          <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
+          <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+          <button type="button" data-zoom="reset">Full span</button>
+          <span class="era-buttons" id="era-buttons"></span>
+          <fieldset class="arc-toggle">
+            <legend>Echo arcs</legend>
+            <label><input type="radio" name="arcs" value="all"><span>All</span></label>
+            <label><input type="radio" name="arcs" value="key" checked><span>Earle 1859 → 1977</span></label>
+            <label><input type="radio" name="arcs" value="off"><span>Off</span></label>
+          </fieldset>
+        </div>
+        <ul class="legend" aria-label="Legend">
+          <li><svg width="16" height="12" aria-hidden="true"><circle cx="8" cy="6" r="4.5" class="lg-dot"/></svg>Dated</li>
+          <li><svg width="26" height="12" aria-hidden="true"><rect x="1" y="2" width="24" height="8" rx="4" class="lg-span"/></svg>Span</li>
+          <li><svg width="26" height="12" aria-hidden="true"><rect x="1" y="2" width="24" height="8" class="lg-approx"/></svg>Approximate</li>
+          <li><svg width="26" height="12" aria-hidden="true"><rect x="1" y="1" width="24" height="10" class="lg-decade"/></svg>Decade</li>
+          <li><span class="flag" aria-hidden="true">⚑</span>Flagged (needs checking)</li>
+          <li><svg width="14" height="14" aria-hidden="true"><line x1="7" y1="0" x2="7" y2="14" class="lg-break"/></svg>Scale changes</li>
+          <li><svg width="26" height="12" aria-hidden="true"><path d="M2,11 C2,1 24,1 24,11" class="lg-arc"/></svg>Echo across time</li>
+          <li><svg width="26" height="12" aria-hidden="true"><path d="M2,11 C2,1 24,1 24,11" class="lg-arc-key"/></svg>Earle 1859 → 1977</li>
+          <li><svg width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="7" class="lg-tribe"/><text x="8" y="11.5" text-anchor="middle" class="lg-tribe-glyph">✓</text></svg>Jury: a tribe</li>
+          <li><svg width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" class="lg-not"/><text x="8" y="11.5" text-anchor="middle" class="lg-not-glyph">✕</text></svg>Jury: not a tribe</li>
+        </ul>
+      </div>
+
+      <div id="timeline" class="timeline" tabindex="-1"></div>
+      <p class="hint">Drag to pan. Pinch, or hold ⌘/Ctrl and scroll, to zoom. Dashed lines mark where the time scale changes; crowded decades are widened. Hover or select an event to see its echoes across time.<br>Keyboard: Tab into the timeline, then ← → move through time, ↑ ↓ move between lanes, Home/End jump to the ends, Enter opens, Esc closes.</p>
+    </section>
+
+    <aside id="panel" class="panel" aria-label="Event details">
+      <div class="panel-empty" id="panel-empty">
+        <p>Select an event on the timeline to read its description, the people involved, linked quotations and sources.</p>
+      </div>
+      <article class="panel-body" id="panel-body" hidden></article>
+    </aside>
+  </main>
+
+  <section id="paired" class="paired" aria-labelledby="pr-title"></section>
+
+  <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+  <div id="live" class="visually-hidden" aria-live="polite"></div>
+
+  <script src="vendor/d3.v7.9.0.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

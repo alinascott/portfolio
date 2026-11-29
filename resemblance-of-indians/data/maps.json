@@ -1,0 +1,57 @@
+{
+  "_schema": "Archival maps drawn faintly behind the timeline lanes for the era they belong to. era_from/era_to are years on the timeline. file is relative to the site root. Fill in source (archive, collection, call number, rights) before publishing; status flagged until then.",
+  "maps": [
+    {
+      "id": "hawley-1765",
+      "file": "assets/maps/hawley-1765.jpg",
+      "short": "Hawley 1765",
+      "title": "Plan of the Indian Plantation at Mashpee",
+      "maker": "Gideon Hawley",
+      "date": "1765-12",
+      "era_from": 1650,
+      "era_to": 1820,
+      "source": null,
+      "status": "flagged",
+      "note": "Title paraphrased from Hawley's own inscription on the sheet ('Mashpee Dec. 1765. This Plan of the Indian Plantation…'). Citation still needed."
+    },
+    {
+      "id": "hales-survey",
+      "file": "assets/maps/hales.jpg",
+      "short": "Hales survey",
+      "title": "Marshpee in the County of Barnstable",
+      "maker": "John G. Hales",
+      "date": null,
+      "era_from": 1820,
+      "era_to": 1875,
+      "source": null,
+      "status": "flagged",
+      "note": "Survey date in the title block to confirm against the original. Citation still needed."
+    },
+    {
+      "id": "usgs-topographic",
+      "file": "assets/maps/usgs.jpg",
+      "short": "USGS topographic sheet",
+      "title": "Topographic sheet showing Mashpee, Barnstable and Nantucket Sound",
+      "maker": "U.S. Geological Survey (Henry Gannett, Chief Geographer; Marcus Baker, Geographer in charge; E. B. Clark, Assistant Topographer)",
+      "date": null,
+      "era_from": 1875,
+      "era_to": 1920,
+      "source": null,
+      "status": "flagged",
+      "note": "Title is descriptive, not from the sheet; the quadrangle name and survey/print date are not visible in the scan and need confirming. Credits are as printed on the sheet. Marks the 'Indian Meeting House' on the Mashpee River. Citation still needed."
+    },
+    {
+      "id": "wpa-topography-1939",
+      "file": "assets/maps/wpa-1939.jpg",
+      "short": "State Planning Board 1939",
+      "title": "Topography, Town of Mashpee",
+      "maker": "Massachusetts State Planning Board (W.P.A. Project No. 17788)",
+      "date": "1939-06",
+      "era_from": 1920,
+      "era_to": 1966,
+      "source": null,
+      "status": "flagged",
+      "note": "Sheet reads 'June 1939, based on U.S.G.S. maps', sheet 51-200 A. Citation still needed."
+    }
+  ]
+}
